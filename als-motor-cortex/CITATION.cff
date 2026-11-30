@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the archived version of this software."
+title: "Multiscale Transcriptomic Architecture of the Amyotrophic Lateral Sclerosis Motor Cortex"
+type: software
+authors:
+  - family-names: Goel
+    given-names: Aadya
+  - family-names: Pei
+    given-names: Shaojun
+  - family-names: Alterovitz
+    given-names: Gil

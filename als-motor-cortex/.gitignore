@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.synapseCache/
+.synapseConfig
+.Rhistory
+.RData
+data/
+single_nucleus/data/
+results_motor_cortex/
+gsva_pathways_used.csv
+gencode.v49.primary_assembly.annotation.gtf
